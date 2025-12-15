@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Colors principals en mode fosc -->
+    <color name="md_theme_primary">#90CAF9</color>
+    <color name="md_theme_onPrimary">#000000</color>
+
+    <color name="md_theme_secondary">#B0BEC5</color>
+    <color name="md_theme_onSecondary">#000000</color>
+
+    <!-- Colors de fons -->
+    <color name="md_theme_background">#121212</color>
+    <color name="md_theme_onBackground">#FFFFFF</color>
+
+    <!-- Botons -->
+    <color name="button_background">#90CAF9</color>
+    <color name="button_text">#000000</color>
+
+</resources>

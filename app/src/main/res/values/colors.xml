@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Colors principals de l'app -->
+    <color name="md_theme_primary">#00639B</color>
+    <color name="md_theme_onPrimary">#FFFFFF</color>
+
+    <color name="md_theme_secondary">#4A6572</color>
+    <color name="md_theme_onSecondary">#FFFFFF</color>
+
+    <!-- Colors de fons -->
+    <color name="md_theme_background">#FFFFFF</color>
+    <color name="md_theme_onBackground">#000000</color>
+
+    <!-- Colors dels botons -->
+    <color name="button_background">#00639B</color>
+    <color name="button_text">#FFFFFF</color>
+
+</resources>

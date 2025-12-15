@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Nom de l'app -->
+    <string name="app_name">DeviceInfo</string>
+
+    <!-- Textos de la UI -->
+    <string name="title_main">Informació del dispositiu</string>
+    <string name="btn_show_info">Mostrar informació</string>
+    <string name="initial_message">Prem el botó per veure informació</string>
+
+    <!-- Content descriptions (accessibilitat) -->
+    <string name="cd_button_show_info">Botó per mostrar informació del dispositiu</string>
+
+    <!-- Etiquetes de dades -->
+    <string name="label_model">Model</string>
+    <string name="label_brand">Marca</string>
+    <string name="label_android_version">Versió d\'Android</string>
+    <string name="label_api_level">Nivell API</string>
+
+</resources>
